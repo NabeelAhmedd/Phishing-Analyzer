@@ -1,0 +1,20 @@
+From: PayPal Security <service@paypa1-secure.xyz>
+To: victim@example.com
+Subject: Urgent: Your Account Has Been Suspended
+Date: Wed, 23 Dec 2026 10:20:00 +0530
+Authentication-Results: mail.example; spf=fail; dkim=fail; dmarc=fail
+Return-Path: <random@unknown-mail.xyz>
+
+Dear Customer,
+
+Your account has been temporarily suspended due to unusual activity.
+
+Verify your account immediately to avoid permanent restrictions.
+
+Click here:
+http://paypa1-secure.xyz/verify
+
+Failure to respond may result in account restrictions.
+
+Regards,
+Security Department

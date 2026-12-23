@@ -1,0 +1,21 @@
+From: Bank Security <security@bank-alerts.click>
+To: customer@example.com
+Subject: Unauthorized Access Detected
+Date: Wed, 23 Dec 2026 10:35:00 +0530
+Authentication-Results: mail.example; spf=fail; dkim=fail; dmarc=fail
+Return-Path: <notification@unknown-bank.click>
+
+Dear Customer,
+
+We detected unauthorized access associated with your banking account.
+
+Your account requires immediate verification.
+
+Please review the security notification:
+
+http://bank-alerts.click/secure
+
+Act now to avoid further restrictions.
+
+Regards,
+Bank Security Department

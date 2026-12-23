@@ -1,0 +1,28 @@
+From: Account Services <notifications@account-support.example>
+To: user@example.com
+Subject: Account Security and Service Update
+Date: Tue, 22 Dec 2026 13:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+Return-Path: <notifications@account-support.example>
+
+Hello,
+
+We are contacting you with an important update regarding your online account.
+
+Your account services will undergo scheduled maintenance tomorrow. Please review the information below.
+
+Official information:
+https://www.google.com
+https://www.microsoft.com
+
+Account information:
+http://192.0.2.10/account
+http://paypa1-alert.xyz/verify
+
+Please review the account information as soon as possible to avoid service interruption.
+
+If you have any questions, contact our support team.
+
+Regards,
+Account Services

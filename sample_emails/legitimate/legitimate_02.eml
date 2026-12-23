@@ -1,0 +1,16 @@
+From: Library Services <library@university.example>
+To: student@example.com
+Subject: Library Book Return Reminder
+Date: Wed, 23 Dec 2026 08:30:00 +0530
+Authentication-Results: mail.example; spf=pass; dkim=pass; dmarc=pass
+Return-Path: <library@university.example>
+
+Hello,
+
+This is a friendly reminder that your borrowed library book is due for return on 28 December 2026.
+
+You can review your borrowing information here:
+https://university.example/library
+
+Thank you,
+Library Services

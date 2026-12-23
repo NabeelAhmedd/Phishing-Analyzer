@@ -1,0 +1,20 @@
+From: Community Events <events@community.example>
+To: user@example.com
+Subject: Your Event Registration Confirmation
+Date: Wed, 23 Dec 2026 09:00:00 +0530
+Authentication-Results: mail.example; spf=pass; dkim=pass; dmarc=pass
+Return-Path: <events@community.example>
+
+Hello,
+
+Thank you for registering for our community technology event.
+
+Your registration has been successfully confirmed.
+
+You can review the event information here:
+https://community.example/events
+
+We look forward to seeing you.
+
+Regards,
+Community Events Team

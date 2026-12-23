@@ -1,0 +1,17 @@
+From: Online Store <offers@shop.example>
+To: customer@example.com
+Subject: Your Shopping Offer Expires Soon
+Date: Wed, 23 Dec 2026 10:00:00 +0530
+Authentication-Results: mail.example; spf=pass; dkim=pass; dmarc=pass
+Return-Path: <offers@shop.example>
+
+Hello,
+
+Your shopping discount is available for a limited time.
+
+Visit our website to review the current offers:
+
+http://shop.example/offers
+
+Thank you,
+Customer Promotions Team

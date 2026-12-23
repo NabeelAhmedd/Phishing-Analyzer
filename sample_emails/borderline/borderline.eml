@@ -1,0 +1,20 @@
+From: Event Coordination <events@community.example>
+To: member@example.com
+Subject: Reminder: Event Registration Closes Soon
+Date: Tue, 22 Dec 2026 11:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+Return-Path: <events@community.example>
+
+Hello,
+
+This is a friendly reminder that registration for our upcoming community technology event closes soon.
+
+If you haven't registered yet, please complete your registration using the link below:
+
+https://bit.ly/community-event-info
+
+We look forward to seeing you at the event.
+
+Regards,
+Event Coordination Team

@@ -1,0 +1,20 @@
+From: Student Services <support@university.example>
+To: student@example.com
+Subject: Your Course Timetable
+Date: Tue, 22 Dec 2026 10:00:00 +0000
+Content-Type: text/plain; charset="utf-8"
+Authentication-Results: mx.example.com; spf=pass; dkim=pass; dmarc=pass
+Return-Path: <support@university.example>
+
+Hello,
+
+Your updated course timetable is now available.
+
+You can view the timetable using the following link:
+
+https://www.university.example/timetable
+
+Please contact the student services department if you have any questions.
+
+Regards,
+Student Services Team

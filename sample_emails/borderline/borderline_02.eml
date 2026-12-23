@@ -1,0 +1,19 @@
+From: Account Notifications <alerts@service.example>
+To: user@example.com
+Subject: Unusual Activity Notification
+Date: Wed, 23 Dec 2026 10:05:00 +0530
+Authentication-Results: mail.example; spf=neutral; dkim=pass; dmarc=pass
+Return-Path: <alerts@service.example>
+
+Hello,
+
+We noticed unusual activity associated with your account.
+
+Please review your recent account activity using the link below:
+
+https://service.example/security
+
+If you do not recognise the activity, contact our support team.
+
+Regards,
+Account Security Team

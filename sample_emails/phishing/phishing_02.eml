@@ -1,0 +1,20 @@
+From: Amazon Account Team <support@amazon-alerts.top>
+To: customer@example.com
+Subject: Final Notice: Confirm Your Identity
+Date: Wed, 23 Dec 2026 10:25:00 +0530
+Authentication-Results: mail.example; spf=fail; dkim=pass; dmarc=fail
+Return-Path: <notice@unknown-alert.top>
+
+Hello,
+
+We detected unauthorized access attempts on your account.
+
+Confirm your identity immediately to restore normal access.
+
+Account verification:
+https://amazon-alerts.top/confirm
+
+Act now to prevent account suspension.
+
+Regards,
+Account Security Team

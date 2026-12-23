@@ -1,0 +1,20 @@
+From: Microsoft Support <security@microsoft-login.xyz>
+To: user@example.com
+Subject: Security Alert: Immediate Action Required
+Date: Wed, 23 Dec 2026 10:30:00 +0530
+Authentication-Results: mail.example; spf=softfail; dkim=fail; dmarc=fail
+Return-Path: <mailer@unknown-sender.xyz>
+
+Hello,
+
+We detected unusual activity associated with your Microsoft account.
+
+Please review your account security immediately.
+
+Use the following link:
+https://microsoft-login.xyz/security
+
+Failure to respond may result in restricted account access.
+
+Regards,
+Microsoft Security Team

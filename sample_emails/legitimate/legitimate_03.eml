@@ -1,0 +1,17 @@
+From: GitHub Notifications <notifications@github.example>
+To: developer@example.com
+Subject: Your Weekly Activity Summary
+Date: Wed, 23 Dec 2026 09:15:00 +0530
+Authentication-Results: mail.example; spf=pass; dkim=pass; dmarc=pass
+Return-Path: <notifications@github.example>
+
+Hello,
+
+Here is your weekly development activity summary.
+
+You can review your recent activity and contributions using the link below:
+
+https://github.example/dashboard
+
+Thank you,
+Developer Notifications
